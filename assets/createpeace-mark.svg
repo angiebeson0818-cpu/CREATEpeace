@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="CREATEpeace">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8862A"/>
+      <stop offset=".35" stop-color="#D4AF37"/>
+      <stop offset=".5" stop-color="#F3DE9A"/>
+      <stop offset=".65" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#A8862A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#glow)"/>
+  <!-- the C: an open ring, the throne you sit in -->
+  <path d="M93 33 A44 44 0 1 0 93 87" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round"/>
+  <!-- three petals: White Rose, Daisy, Lily -->
+  <g fill="none" stroke="url(#g)" stroke-width="3" stroke-linejoin="round">
+    <path d="M60 30 C51 40 51 52 60 60 C69 52 69 40 60 30 Z" fill="#FDFBF3" fill-opacity=".1"/>
+    <path d="M60 60 C50 58 40 50 37 40 C48 39 57 47 60 60 Z"/>
+    <path d="M60 60 C70 58 80 50 83 40 C72 39 63 47 60 60 Z"/>
+  </g>
+  <!-- the stream passing beneath -->
+  <path d="M30 76 C40 70 48 82 60 76 S80 70 90 76" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 87 C44 82 52 92 60 87 S76 82 84 87" fill="none" stroke="#FDFBF3" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+</svg>
